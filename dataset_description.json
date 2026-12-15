@@ -1,0 +1,25 @@
+{
+  "Name": "Dataset for the paper \"Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Basiński, Krzysztof"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.15341474",
+      "URL": "https://zenodo.org/records/15341474"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-026-41129-7",
+    "https://zenodo.org/records/15341474",
+    "https://doi.org/10.1101/2025.09.14.676123"
+  ],
+  "EthicsApprovals": [
+    "The protocol for this study was approved by the Scientific Research Bioethics Committee of the Medical University of Gdańsk (reference number KB/489/2024) and followed the Declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
