@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Basiński, Krzysztof": {
+      "orcid": "0000-0002-1280-3383",
+      "affiliations": [
+        {
+          "name": "Gdańsk Medical University",
+          "identifier": "https://ror.org/019sbgd69",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15341474",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-026-41129-7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.09.14.676123",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001734",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001734",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset for the paper \"Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds\"",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "100 GB (36 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "Raw EEG recordings from 35 healthy participants performing an auditory roving oddball task, collected to study how mismatch responses relate to the inharmonicity of complex sounds. Data were recorded with an active BioSemi system using 64 scalp channels and 2 EOG channels at 2048 Hz. The BIDS conversion keeps the signals identical to the original Zenodo release.",
+  "methods_description": "EEG was recorded with an active BioSemi system (64 scalp electrodes plus 2 EOG channels) at a 2048 Hz sampling rate while participants completed an auditory roving oddball task. The study was approved by the Scientific Research Bioethics Committee of the Medical University of Gdańsk, and participants consented to open data sharing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "mismatch negativity"
+    },
+    {
+      "term": "Auditory Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
+    },
+    {
+      "term": "roving oddball"
+    },
+    {
+      "term": "inharmonicity"
+    },
+    {
+      "term": "complex sounds"
+    }
+  ],
+  "source_hash": "6bf5a56e9b787c659a7a19ae66148cf1d002b46c922db4ccfabba43f29e2f27d"
+}
