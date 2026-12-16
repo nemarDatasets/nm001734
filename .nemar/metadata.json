@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for the paper \"Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds\"",
-  "description": "Raw EEG recordings from 35 healthy participants performing an auditory roving oddball task designed to examine how mismatch responses vary with the inharmonicity of complex sounds. Data were acquired with a 64-channel BioSemi system plus 2 EOG channels at 2048 Hz and are shared in BIDS format. The dataset supports analysis of non-linear relationships between auditory deviance detection and sound inharmonicity.",
-  "methods_description": "Active BioSemi EEG recorded from 64 scalp channels and 2 EOG channels at a 2048 Hz sampling rate during an auditory roving oddball task. Participants were healthy volunteers who consented to open data sharing. The study was approved by the Scientific Research Bioethics Committee of the Medical University of Gdańsk.",
+  "description": "Raw EEG recordings from 35 healthy participants performing an auditory roving oddball task, collected to study how mismatch responses relate to the inharmonicity of complex sounds. Data were recorded with an active BioSemi system using 64 scalp channels and 2 EOG channels at 2048 Hz, and are organized in BIDS format.",
+  "methods_description": "EEG was recorded with an active BioSemi system (64 scalp channels plus 2 EOG channels) at a sampling rate of 2048 Hz while participants completed an auditory roving oddball task. Files are provided as BDF recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8f481397b3786a1bc301bdeef3e7fdfe625418f3e3a311a5bf78475bea281e68"
+  "source_hash": "e20f98ce8c511a942e44448c987bdb097af6eaea5bf950a72686d6cd295e376a"
 }
