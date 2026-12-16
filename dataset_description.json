@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Basi\u0144ski, Krzysztof"
+    "Basiński, Krzysztof"
   ],
   "SourceDatasets": [
     {
@@ -19,8 +19,9 @@
     "https://doi.org/10.1101/2025.09.14.676123"
   ],
   "EthicsApprovals": [
-    "The protocol for this study was approved by the Scientific Research Bioethics Committee of the Medical University of Gda\u0144sk (reference number KB/489/2024) and followed the Declaration of Helsinki."
+    "The protocol for this study was approved by the Scientific Research Bioethics Committee of the Medical University of Gdańsk (reference number KB/489/2024) and followed the Declaration of Helsinki."
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001734"
 }
