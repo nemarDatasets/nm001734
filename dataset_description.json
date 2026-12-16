@@ -21,6 +21,6 @@
   "EthicsApprovals": [
     "The protocol for this study was approved by the Scientific Research Bioethics Committee of the Medical University of Gda\u0144sk (reference number KB/489/2024) and followed the Declaration of Helsinki."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }
