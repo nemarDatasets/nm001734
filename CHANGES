@@ -8,4 +8,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-15
-  - NEMAR BIDS conversion of Dataset for the paper "Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds" (DOI 10.5281/zenodo.15341474): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of Dataset for the paper "Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds" (DOI 10.5281/zenodo.15341474): recordings converted converted from upstream recordings.

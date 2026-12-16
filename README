@@ -10,7 +10,7 @@ This BIDS dataset contains 35 recordings (35 BDF) from 35 subject labels, 66.8 h
 
 ## Citation and contact
 
-Basiński, Krzysztof. "Dataset for the paper "Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds"". https://zenodo.org/records/15341474. This deposit is a signal-identical BIDS conversion of that release.
+Basiński, Krzysztof. "Dataset for the paper "Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds"". https://zenodo.org/records/15341474. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 Upstream record: Dataset for the paper "Non-linear relationships between auditory mismatch responses and the inharmonicity of complex sounds", https://doi.org/10.5281/zenodo.15341474 (CC-BY-4.0), retrieved 2026-12-15.
@@ -34,4 +34,4 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering 
 
 ## At a glance
 
-- 35 participant(s); 35 EEG recording(s); task(s): hm; device (sidecar): Biosemi; sampling 2048.0 Hz (conversion is signal-identical; details in Conversion above).
+- 35 participant(s); 35 EEG recording(s); task(s): hm; device (sidecar): Biosemi; sampling 2048.0 Hz (conversion is converted from upstream recordings; details in Conversion above).

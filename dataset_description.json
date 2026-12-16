@@ -4,12 +4,13 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Basiński, Krzysztof"
+    "Basi\u0144ski, Krzysztof"
   ],
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.15341474",
-      "URL": "https://zenodo.org/records/15341474"
+      "URL": "https://zenodo.org/records/15341474",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
@@ -18,7 +19,7 @@
     "https://doi.org/10.1101/2025.09.14.676123"
   ],
   "EthicsApprovals": [
-    "The protocol for this study was approved by the Scientific Research Bioethics Committee of the Medical University of Gdańsk (reference number KB/489/2024) and followed the Declaration of Helsinki."
+    "The protocol for this study was approved by the Scientific Research Bioethics Committee of the Medical University of Gda\u0144sk (reference number KB/489/2024) and followed the Declaration of Helsinki."
   ],
   "Version": "1.0.1",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
